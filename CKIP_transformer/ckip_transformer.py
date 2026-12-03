@@ -12,6 +12,9 @@ from typing import Dict, List, Tuple
 
 from ckip_transformers.nlp import CkipPosTagger, CkipWordSegmenter  # type: ignore[import-not-found]
 
+import warnings
+warnings.filterwarnings("ignore", category=UserWarning)
+warnings.filterwarnings("ignore", category=FutureWarning)
 #  create simple data-holding classes.
 @dataclass
 class TaggedToken:
